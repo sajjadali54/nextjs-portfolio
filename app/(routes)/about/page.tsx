@@ -124,9 +124,10 @@ export default function AboutPage() {
               During a funded exchange at the Norwegian University of Science
               and Technology, I trained and compared deep learning models for
               facial emotion recognition and learned to evaluate them properly.
-              In the same period, an eight-week AI/ML internship at Syzen
-              Technologies gave me practical computer vision work. Both inform
-              how I approach data-heavy problems as a software engineer.
+              From 2022 to 2024 I also worked as a machine learning engineer at
+              Syzen Technologies, a startup, on computer vision work ranging
+              from client datasets to a robotics demo. Both inform how I
+              approach data-heavy problems as a software developer.
             </p>
             <Link href="/education" className="about-text-link mt-3">
               Education and exchange <FiArrowUpRight aria-hidden="true" />

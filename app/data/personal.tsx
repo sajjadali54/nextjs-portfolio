@@ -1,6 +1,6 @@
 export const personal = {
   name: "Sajjad Ali",
-  title: "Senior Software Engineer",
+  title: "Senior Software Developer",
   company: "Badri Solutions",
   location: "Karachi, Pakistan",
   companyUrl: "https://badriconsultancy.com/",

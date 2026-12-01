@@ -1,6 +1,6 @@
 export const jobs = [
   {
-    title: "Senior Software Engineer",
+    title: "Senior Software Developer",
     image: "/badri.jpg",
     companyName: "Badri Solutions",
     companyUrl: "https://badriconsultancy.com/",
@@ -54,20 +54,24 @@ export const jobs = [
     tags: ["MERN", "Flutter", "Web3", "REST APIs", "Django"],
     image: "/solspro.png",
   },
-  // Source: Syzen Technologies internship letter (private-resumes/), 8 weeks from 14 Aug 2023.
-  // The NTNU research exchange is listed under Education only, not as employment.
+  // Paid full-time startup role (Sajjad confirmed; he holds joining and termination letters).
+  // Worked after classes during his final BS year, then remotely during the NTNU exchange.
+  // Role ended when the startup closed. A separate letter also records an Aug–Oct 2023
+  // internship; keep the dates consistent with the joining and termination letters.
+  // The NTNU exchange is listed under Education only, not as employment.
   {
-    title: "AI/ML Intern",
+    title: "Machine Learning Engineer",
     companyName: "Syzen Technologies",
-    startDate: "2023-08-14",
-    endDate: "2023-10-09",
+    startDate: "2022-07-01",
+    endDate: "2024-03-31",
     subtitle:
-      "Eight-week internship in AI and machine learning, focused on computer vision and self-supervised learning.",
+      "Machine learning role at an early-stage startup, alongside my final university year and then remotely during my exchange in Norway, until the company closed.",
     duties: [
-      "Worked on multiple computer vision projects under the guidance of a Computer Vision Engineer.",
-      "Applied self-supervised learning techniques to computer vision problems.",
+      "Configured and ran state-of-the-art machine learning models on sample datasets and freelance client projects.",
+      "Wrote Python control code for a humanoid robot to deliver a speech, built in collaboration with the university tech fest and demonstrated live.",
+      "Trained and evaluated deep learning models for computer vision, including self-supervised learning, under the guidance of a Computer Vision Engineer.",
     ],
-    tags: ["Computer Vision", "Self-Supervised Learning", "Machine Learning"],
+    tags: ["Computer Vision", "Self-Supervised Learning", "Python", "Robotics"],
   },
 ];
 
